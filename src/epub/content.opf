@@ -46,7 +46,7 @@
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
-		<dc:abstract>A young woman is courted by a man her father disapproves of.</dc:abstract>
+		<meta property="schema:abstract">A young woman is courted by a man her father disapproves of.</meta>
 		<dc:description>
 			&lt;p&gt;Catherine Sloper is a shy, plain, and not very clever young lady. She lives with her widowed father, a respected doctor, in Washington Square, a fairly new neighborhood in Greenwich Village. Catherine has a sizable income left by her mother, and stands to inherit a fortune from her father. Men don’t pay much attention to her—until she meets Mr. Townsend.&lt;/p&gt;
 			&lt;p&gt;The two quickly become interested in each other, but Catherine’s father disapproves of the match. He has determined that Townsend is an idler and only cares about Catherine’s money. Catherine refuses to give up Townsend, and remains as firmly for him as her father is against him. Her meddlesome aunt, Mrs. Penniman, becomes overly involved, trying to steer each actor according to her own foolish and romantic notions.&lt;/p&gt;
