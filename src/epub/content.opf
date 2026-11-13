@@ -66,8 +66,9 @@
 		<link href="https://en.wikipedia.org/wiki/Henry_James" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n78091982.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
-		<dc:contributor id="artist">James Abbott McNeill Whistler</dc:contributor>
-		<meta property="file-as" refines="#artist">Whistler, James Abbott McNeill</meta>
+		<dc:contributor id="artist">James McNeill Whistler</dc:contributor>
+		<meta property="file-as" refines="#artist">Whistler, James McNeill</meta>
+		<meta property="schema:alternateName" refines="#artist">James Abbott McNeill Whistler</meta>
 		<link href="https://en.wikipedia.org/wiki/James_McNeill_Whistler" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n79032293.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
