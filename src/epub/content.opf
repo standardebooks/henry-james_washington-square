@@ -31,18 +31,18 @@
 		<dc:title id="title">Washington Square</dc:title>
 		<meta property="file-as" refines="#title">Washington Square</meta>
 		<dc:subject id="subject-1">Young women--Fiction</dc:subject>
-		<dc:subject id="subject-2">Love stories</dc:subject>
-		<dc:subject id="subject-3">Domestic fiction</dc:subject>
-		<dc:subject id="subject-4">Fathers and daughters--Fiction</dc:subject>
-		<dc:subject id="subject-5">Washington Square (New York, N.Y.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008114026</meta>
+		<dc:subject id="subject-2">Love stories</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh86004353</meta>
+		<dc:subject id="subject-4">Fathers and daughters--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008103515</meta>
+		<dc:subject id="subject-5">Washington Square (New York, N.Y.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
